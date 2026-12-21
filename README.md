@@ -5,7 +5,7 @@ Portfolio Marcel-Dylan NTETE
 - `projets.html` :mes projets
 - `contact.html` : formulaire de contact
 - `css/style.css` : styles personnels
-- `assets/photo-marcel.jpg` : portrait
+- `images`: photo
 
 
 
